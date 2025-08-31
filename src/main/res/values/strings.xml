@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dragon Ball Radar Watch Face</string>
+    <string name="watchface_name">Dragon Ball Radar</string>
+    <string name="config_title">Dragon Ball Radar Settings</string>
+</resources>
